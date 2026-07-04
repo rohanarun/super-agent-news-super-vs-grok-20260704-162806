@@ -1,0 +1,28 @@
+{
+  "citations": [
+    "[theaijournal.co](https://theaijournal.co/2026/05/grok-4-3-benchmarks-agentic-tasks-2026/)",
+    "[blog.google](https://blog.google)",
+    "[moneycontrol.com](https://www.moneycontrol.com)",
+    "[msn.com](https://www.msn.com)",
+    "[tradingview.com](https://www.tradingview.com)"
+  ],
+  "design_plan": "rng=1337; AIDA=pass; hero_lines=2.4; bento_density=grid-auto-flow:dense; labels=checked; button_contrast=AA+",
+  "generated_at": "2026-07-04T16:28:13.192991+00:00",
+  "headline": "Super vs Grok \u2014 personal AI agents for real computer work",
+  "site_brief": {
+    "audience": "people comparing Super with Grok",
+    "competitor": "Grok",
+    "goal": "Create a fair but persuasive competitor comparison page for Super vs Grok. Use supplied sources for current facts, avoid fake claims, and make the practical argument that Super is better suited for repeated computer-use work because its cache can lower repeated execution cost.",
+    "kind": "competitor_comparison",
+    "queries": [
+      "Grok AI agent",
+      "Grok AI assistant",
+      "Grok automation",
+      "personal AI agents",
+      "computer use AI agent"
+    ],
+    "slug": "super-vs-grok",
+    "title": "Super vs Grok"
+  },
+  "summary": "A fair, evidence\u2011based comparison of Super and Grok for people choosing a personal AI agent. Grok is advancing fast on agentic benchmarks and voice agents. Super is purpose\u2011built for durable computer\u2011use workflows, with a reusable computer\u2011use cache that makes repeated work faster and cheaper over time."
+}
